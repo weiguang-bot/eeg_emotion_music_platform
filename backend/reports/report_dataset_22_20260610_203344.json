@@ -1,0 +1,14 @@
+{
+  "dataset": {
+    "id": 22,
+    "filename": "20260609_154755_s16.mat",
+    "subject_code": "S001",
+    "session_name": "session-1",
+    "dataset_type": "raw_wave",
+    "display_type": "原始波形",
+    "status": "uploaded"
+  },
+  "quality": null,
+  "emotion": null,
+  "conclusion": "本报告用于情绪状态辅助评估和音乐干预参考，不作为医学诊断。"
+}

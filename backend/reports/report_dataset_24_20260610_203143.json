@@ -1,0 +1,32 @@
+{
+  "dataset": {
+    "id": 24,
+    "filename": "20260610_202911_3_3.mat",
+    "subject_code": "S001",
+    "session_name": "session-1",
+    "dataset_type": "raw_wave",
+    "display_type": "原始波形",
+    "status": "inferred"
+  },
+  "quality": {
+    "id": 28,
+    "score": 94.0,
+    "level": "good",
+    "suggestion": "暂无质控建议",
+    "metrics": null,
+    "summary": null,
+    "created_at": "2026-06-10T12:30:09"
+  },
+  "emotion": {
+    "id": 21,
+    "label": "积极",
+    "confidence": 0.378,
+    "risk_level": "low",
+    "valence": 0.744,
+    "arousal": 0.663,
+    "model_version": "LA-CTMixer-auto-detected-input-v3",
+    "explanation": "系统已按训练脚本读取/转换 SEED DE 特征，并输入 LA-CTMixer 模型进行推理。整份文件的主导情绪判断为“积极”，置信度为 0.378。本次使用 3394 个样本，模型输入形状为 [N, 1, 62, 5]。该结果用于情绪状态辅助评估和音乐干预参考，不作为医学诊断。",
+    "created_at": "2026-06-10T12:30:41"
+  },
+  "conclusion": "本报告用于情绪状态辅助评估和音乐干预参考，不作为医学诊断。"
+}
